@@ -2,7 +2,7 @@ MOOD HOUSE｜深夜心情療癒所
 ================================
 
 如何使用
-1. 解壓縮 Mood-House.zip。
+1. 解壓縮 Mood-House.zip。 
 2. 使用 VS Code 開啟 Mood-House 資料夾。
 3. 建議安裝 VS Code 的 Live Server 擴充功能。
 4. 在 index.html 按右鍵，選擇「Open with Live Server」。
